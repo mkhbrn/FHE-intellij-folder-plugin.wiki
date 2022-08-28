@@ -7,7 +7,7 @@ Actions are clickable menu items that can be defined in already existing menus (
 - actions must be placed in `<actions></actions>` tags and can be grouped together in submenus with `<group></group>`
 - single or multiple actions can be placed in groups and be separated with a horizontal line `<separator></separator>`
 - a groups position in a menu can be set with `<add-to-group group-id=""/>` tag
-- the action must define `id=""` and `class=""` attributes (id must be a unique string that no other action uses) (class must be the package class path that implements `AnAction()`)
+- the action must define `id=""` (must be a unique string that no other action uses) and `class=""` attributes (must be the package class path that implements `AnAction()`)
 - other useful action attributes are `text=""` (displayed text in menu item) and `icon=""` (path to an icon)
 
 ## Declaration in code
