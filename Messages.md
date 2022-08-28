@@ -20,7 +20,7 @@ An implementation of this class is used to retrieve Strings from a bundle using 
 ### Example
 ```
 @NonNls
-private const val BUNDLE = "messages.MyBundle"
+private const val BUNDLE = "messages.BundleName"
 
 object MyBundle : DynamicBundle(BUNDLE) {
 
