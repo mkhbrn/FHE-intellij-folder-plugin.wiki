@@ -1,11 +1,21 @@
 # Actions
 
 ## Declaration in .xml
+- to define an action there must be a declaration in the plugin.xml file
+- actions must be placed in `<actions></actions>` tags and can be grouped together in submenus with `<group></group>`
+- single or multiple actions can be placed in groups and be separated with a horizontal line `<separator></separator>`
+- a groups position in a menu can be set with `<add-to-group group-id=""/>` tag
+- the action must define `id=""` and `class=""` attributes (id must be a unique string that no other action uses) (class must be the package class path that implements `AnAction()`)
+- other useful action attributes are `text=""` (displayed text in menu item) and `icon=""` (path to an icon)
 
 ## Declaration in code
+- implement `AnAction()` Class 
+- must implement `fun actionPerformed(action: AnActionEvent)` method, this is only called when the menu item is clicked, here should be code that might take a long time
+- should implement `fun update(action: AnActionEvent)` method, this is called every time the menu item is shown, therefore it should only do light/fast operations
+- `AnActionEvent` parameter contains neccesary data (eg. filename, filetype,..) and it can change the appearance of the menu item(eg. text, visibility,...) with `AnActionEvent.presentation`
+
 
 ## Custom Action class
 
 - when is which function called (how and when should they do something?) -- especially those that are not in the normal documentation
 - where shuld what be in .xml
-- 
