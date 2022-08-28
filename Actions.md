@@ -1,5 +1,7 @@
 # Actions
 
+Actions are clickable menu items that can be defined in already existing menus (e.g. rightclick on item in project view, submenu in the tools tab, ...) that can run custom code when clicked
+
 ## Declaration in .xml
 - to define an action there must be a declaration in the plugin.xml file
 - actions must be placed in `<actions></actions>` tags and can be grouped together in submenus with `<group></group>`
