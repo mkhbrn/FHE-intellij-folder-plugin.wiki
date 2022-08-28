@@ -1,4 +1,3 @@
-# Actions
 
 Actions are clickable menu items that can be defined in already existing menus (e.g. right click on item in project view, submenu in the tools tab, ...) that can run custom code when clicked
 To make an action there `AnAction` Class must be implemented and registered in `plugin.xml` 
