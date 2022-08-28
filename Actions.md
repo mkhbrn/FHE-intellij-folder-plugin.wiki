@@ -1,7 +1,9 @@
 # Actions
 
-Actions are clickable menu items that can be defined in already existing menus (e.g. rightclick on item in project view, submenu in the tools tab, ...) that can run custom code when clicked
+Actions are clickable menu items that can be defined in already existing menus (e.g. right click on item in project view, submenu in the tools tab, ...) that can run custom code when clicked
 To make an action there `AnAction` Class must be implemented and registered in `plugin.xml` 
+
+[Official Action Documentation](https://plugins.jetbrains.com/docs/intellij/basic-action-system.html#action-implementation)
 
 ## Declaration in `plugin.xml`
 - to define an action there must be a declaration in the plugin.xml file
