@@ -5,6 +5,9 @@
 - added to the settingspage with add...(component variable name, ...)
 - 
 
+
+## Overridable functions
+
 ## Define Settings Page in plugin.xml
 - define extention
 > define applicationConfigurable
