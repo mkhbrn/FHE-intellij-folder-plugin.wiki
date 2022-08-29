@@ -1,18 +1,19 @@
-Welcome to the FHE-intellij-folder-plugin wiki!
+This Plugin can be used to create virutal folders subfolders by splitting up filenames by custom delimiters.
+It is intended to be used on the resources folder in AndroidStudio.
 
+This Plugin was created as part of an Univercity Project at [FHE](https://www.fh-erfurt.de/)
 
-- Actions
-- Warnings
-- TreeStructure Manipulation
-- Files, Folders and Nodes
-- Publishing
-- Saving User Data (Persisting)
-- Settings
-
-## Order of Activities
-- made actiosn (clickable menu items)
-- get Data from TreeStructure, edit Treestructure; in which sequence is the interation through the TreeStructure working?
+## Steps I took to create the plugin
+- made actions (clickable menu items)
+- getting data from treestructure
+- editing treestructure
 - make virtual folders so the treestructure appears changed
 - make a settings page
-- save settings and modified treestructure data in percistant Storage
-- 
+- save settings and modified treestructure data in persistent Storage
+- relocation user accessable string to MyBundle.properties
+
+## Using Gradle
+- the Plugin can be tested in a new IntelliJ instance by running Gradle.runIde
+- the Plugin can be exported as a .zip by running Gradle.buildPlugin and can be found i `build` -> `distributions` -> `.zip file`
+- the exported .zip can be installed in an ide by going to `Settings` -> `Plugins` -> `Settings`(middle top) -> `Intall Plugin from Disk...`
+![image](https://user-images.githubusercontent.com/61619428/187281634-bbae408b-722f-4094-a8ee-3792258fdf1b.png)
