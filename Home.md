@@ -12,6 +12,14 @@ This Plugin was created as part of an Univercity Project at [FHE](https://www.fh
 - save settings and modified treestructure data in persistent Storage
 - relocation user accessable string to MyBundle.properties
 
+## Roadmap for future versions
+- [ ] multiple file seperators
+- [ ] single file collapse
+- [ ] only folding a single folder level 
+- [ ] vitual have the same right click menu as the file or real folder above
+- [ ] creating a new .xml file preloads the current filestructure in the name parameter
+
+
 ## Using Gradle
 - the Plugin can be tested in a new IntelliJ instance by running Gradle.runIde
 - the Plugin can be exported as a .zip by running Gradle.buildPlugin and can be found i `build` -> `distributions` -> `.zip file`
