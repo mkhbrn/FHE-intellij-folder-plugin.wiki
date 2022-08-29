@@ -25,3 +25,15 @@ This Plugin was created as part of an Univercity Project at [FHE](https://www.fh
 - the Plugin can be exported as a .zip by running Gradle.buildPlugin and can be found i `build` -> `distributions` -> `.zip file`
 - the exported .zip can be installed in an ide by going to `Settings` -> `Plugins` -> `Settings`(middle top) -> `Intall Plugin from Disk...`
 ![image](https://user-images.githubusercontent.com/61619428/187281634-bbae408b-722f-4094-a8ee-3792258fdf1b.png)
+
+## Known warnings
+These warnings can be safely ignored as of [this thread](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360010413299-Unexplained-Illegal-Reflective-Access-Operation-on-JreHiDpiUtil)
+
+```WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.ui.JreHiDpiUtil to method sun.java2d.SunGraphicsEnvironment.isUIScaleEnabled()
+WARNING: Please consider reporting this to the maintainers of com.intellij.ui.JreHiDpiUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+2022-04-30 12:28:07,028 [   1546]   WARN - j.internal.DebugAttachDetector - Unable to start DebugAttachDetector, please add `--add-exports java.base/jdk.internal.vm=ALL-UNNAMED` to VM options 
+```
+
