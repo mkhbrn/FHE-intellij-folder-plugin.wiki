@@ -15,9 +15,9 @@ exampleKeyParams= Text with one {0} and another {1} parameter
 ```
 
 # Implementation of `DynamicBundle`
-An implementation of this class is used to retrieve Strings from a bundle using a key and if provided additional text input parameters. 
+An implementation of this class is used to retrieve Strings from a bundle using a key and if provided additional text input parameters. Strings can be accessed with `MyBundle.message(keyString)`
 
-### Example
+### Example implementation
 ```
 @NonNls
 private const val BUNDLE = "messages.BundleName"
