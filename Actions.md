@@ -44,6 +44,8 @@ To make an action there `AnAction` Class must be implemented and registered in `
 - must implement `fun actionPerformed(action: AnActionEvent)` method, this is only called when the menu item is clicked, here should be code that might take a long time
 - should implement `fun update(action: AnActionEvent)` method, this is called every time the menu item is shown, therefore it should only do light/fast operations
 - `AnActionEvent` parameter contains neccesary data (eg. filename, filetype,..) and it can change the appearance of the menu item(eg. text, visibility,...) with `AnActionEvent.presentation`
+- action.getData([Example_Keys](https://upsource.jetbrains.com/idea-ce/file/idea-ce-4d741bc560dd19306d4624d7c8a88aea537f4e6f/platform/editor-ui-api/src/com/intellij/openapi/actionSystem/CommonDataKeys.java?_ga=2.128695436.1017619852.1651310593-1403583720.1649957955))
+
 
 ### Example
 ```
