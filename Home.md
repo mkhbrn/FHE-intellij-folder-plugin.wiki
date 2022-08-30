@@ -27,6 +27,19 @@ This Plugin was created as part of an Univercity Project at [FHE](https://www.fh
 
 ![image](https://user-images.githubusercontent.com/61619428/187281634-bbae408b-722f-4094-a8ee-3792258fdf1b.png)
 
+## How it works
+
+- uncomposed files\
+![uncomposed_folder](https://user-images.githubusercontent.com/61619428/187520066-6218d302-0c73-4301-9825-730bdd7d0fdc.PNG)
+
+
+- click on the menu\
+![menu_item](https://user-images.githubusercontent.com/61619428/187520052-6850e590-f3c9-4ba6-bb28-e37067744e51.PNG)
+
+- composed files\
+![composed_folders](https://user-images.githubusercontent.com/61619428/187520037-f67eaf6e-0691-47e3-b25e-73adc78f297c.PNG)
+
+
 ## Known warnings
 These warnings can be safely ignored as of [this thread](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360010413299-Unexplained-Illegal-Reflective-Access-Operation-on-JreHiDpiUtil)
 
