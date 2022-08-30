@@ -24,6 +24,7 @@ This Plugin was created as part of an Univercity Project at [FHE](https://www.fh
 - the Plugin can be tested in a new IntelliJ instance by running Gradle.runIde
 - the Plugin can be exported as a .zip by running Gradle.buildPlugin and can be found i `build` -> `distributions` -> `.zip file`
 - the exported .zip can be installed in an ide by going to `Settings` -> `Plugins` -> `Settings`(middle top) -> `Intall Plugin from Disk...`
+
 ![image](https://user-images.githubusercontent.com/61619428/187281634-bbae408b-722f-4094-a8ee-3792258fdf1b.png)
 
 ## Known warnings
