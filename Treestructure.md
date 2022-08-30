@@ -1,6 +1,15 @@
-Treestructure (File/Folder Structure of a Project)
+## Treestructure (File/Folder Structure of a Project)
 
-- order can be manipulated
-- files can be hidden or added with code
-- file/folder appearence can be altered
-- 
+Treestructure is the folder an file view of the Ide.\
+It can be analized and manipulated in code. Files and folders can be hidden, added, deleted and their apperance can be altered.
+
+![image](https://user-images.githubusercontent.com/61619428/187498701-34cc8e71-8010-45e5-86db-2afbc00f5f4f.png)
+
+## Implementing TreeStructureProvider
+
+To change the treestructure there must be an implemetation of `TreeStructureProvider` and implements the `modify()` method. The method is
+
+
+## Treestructure registration in plugin.xml
+
+The class that implements the `TreeStructureProvider` Class must be registered in plugin.xml by added the  `<treeStructureProvider implementation=""/>` tag and adding the packagepath of the implementation as parameter.
